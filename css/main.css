@@ -1,0 +1,20 @@
+h1{
+    color: #143cdc;
+    font-size: 60px;
+    text-align: center;
+    background-color: black;
+    text-decoration: underline;
+}
+
+p{
+    font-weight: bold;
+    font-style: italic;
+}
+
+img{
+    width: 300px;
+    height: 300px;
+}
+img:hover{
+    opacity: 0.8;
+}
